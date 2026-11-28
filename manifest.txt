@@ -1,0 +1,3 @@
+version=22
+url=https://raw.githubusercontent.com/prxfv/eline-cloud/main/loader.exe
+sha256=55C0E92838463F2E591BB000E9157028C2F7C52BE42AA24046A30A94F4DEAAA1
